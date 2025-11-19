@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="체크인 장소"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/edt_place_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="장소명을 입력하세요"
+            android:textSize="16sp"
+            android:background="@drawable/edittext_outline"
+            android:padding="12dp"
+            android:textColor="#111"
+            android:textColorHint="#999"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="실천 내용"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/edt_memo"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="무엇을 실천했는지 적어주세요"
+            android:gravity="top"
+            android:background="@drawable/edittext_outline"
+            android:padding="12dp"
+            android:textColor="#111"
+            android:textColorHint="#999"
+            android:textSize="15sp"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btn_submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="체크인 완료"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:textStyle="bold"
+            android:padding="14dp" />
+    </LinearLayout>
+</ScrollView>

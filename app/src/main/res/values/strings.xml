@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">EcoCheckInApp</string>
+
+    <string-array name="place_categories">
+        <item>All</item>
+        <item>제로웨이스트</item>
+        <item>리필스테이션</item>
+        <item>중고</item>
+        <item>생활용품</item>
+    </string-array>
+</resources>
+
